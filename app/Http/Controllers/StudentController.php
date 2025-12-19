@@ -73,3 +73,13 @@ class StudentController extends Controller
             ->with('success', 'Student deleted successfully!');
     }
 }
+
+/*
+DB_CONNECTION=mysql
+DB_HOST=switchback.proxy.rlwy.net:20864
+DB_PORT=20864
+DB_DATABASE=railway 
+DB_USERNAME=root
+DB_PASSWORD=giktORrDvcxowVfwtazGmGoSVHkNKflb
+
+*/

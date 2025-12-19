@@ -17,7 +17,7 @@
 
 
 @if(session('success'))
-    <p style="color:green; font-weight:bold;">{{ session('success') }}</p>
+    <p style="color:black; font-weight:bold;">{{ session('success') }}</p>
 @endif
 
 
